@@ -17,7 +17,7 @@
 
 I'm a full stack developer. I build business websites, CRM systems and e-commerce stores for clients, working on the database, the backend and the pages people see. I like turning a client's requirement into a working, responsive website. After launch I can also take care of updates, bug fixes and on-page SEO, and I design social media posts when a project needs them.
 
-**120+ projects · 2 years of experience · Planet Media Centre · PHP, Laravel, JavaScript, React**
+**120+ projects · 2 years of experience · Previously at Planet Media Centre · PHP, Laravel, JavaScript, React**
 
 <!-- /EDIT -->
 
@@ -32,7 +32,7 @@ I'm a full stack developer. I build business websites, CRM systems and e-commerc
 
 <p>
 <b>Backend</b><br>
-<picture><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP" height="28"></picture> <picture><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=FFFFFF" alt="Laravel" height="28"></picture> <picture><img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=FFFFFF" alt="CodeIgniter" height="28"></picture> <picture><img src="https://img.shields.io/badge/Node.js-579348?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" height="28"></picture> <picture><img src="https://img.shields.io/badge/Express-0A0A0A?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" height="28"></picture> <picture><img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=FFFFFF" alt="WordPress" height="28"></picture> <picture><img src="https://img.shields.io/badge/Eloquent-FF2D20?style=for-the-badge&logo=laravel&logoColor=FFFFFF" alt="Eloquent" height="28"></picture>
+<picture><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=FFFFFF" alt="PHP" height="28"></picture> <picture><img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=FFFFFF" alt="Laravel" height="28"></picture> <picture><img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=FFFFFF" alt="CodeIgniter" height="28"></picture> <picture><img src="https://img.shields.io/badge/Node.js-579348?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" height="28"></picture> <picture><img src="https://img.shields.io/badge/Express-0A0A0A?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" height="28"></picture> <picture><img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=FFFFFF" alt="WordPress" height="28"></picture>
 </p>
 
 <p>
@@ -99,10 +99,6 @@ I'm a full stack developer. I build business websites, CRM systems and e-commerc
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=MohammadMahtab&bg_color=0d1117&color=34D399&line=34D399&point=E6EDF3&area=true&area_color=34D399&hide_border=true&height=400&custom_title=Mohammad%20Mahtab%27s%20Contribution%20Activity">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=MohammadMahtab&bg_color=ffffff&color=047857&line=059669&point=1F2328&area=true&area_color=059669&hide_border=true&height=400&custom_title=Mohammad%20Mahtab%27s%20Contribution%20Activity" alt="Contribution activity graph of Mohammad Mahtab" width="100%">
-  </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohammadMahtab/MohammadMahtab/output/snake-dark.svg?v=2">
     <img src="https://raw.githubusercontent.com/MohammadMahtab/MohammadMahtab/output/snake-light.svg?v=2" alt="Snake animation eating through the GitHub contribution graph" width="100%">
